@@ -1,0 +1,84 @@
+volume,id,number,kind,title,page,source,line,section
+Volume III,N.1,1.1,Theorem,Recovery and renewal,5,native-dynamics-and-reachability.md,33,1. Foundations and standing results / 1.1 Which questions does a record answer?
+Volume III,D.1,1.2,Definition,Finite configuration and local reference,5,native-dynamics-and-reachability.md,45,"1. Foundations and standing results / 1.2 Finite stages, restrictions and cost"
+Volume III,D.2,1.3,Theorem,"Cost, bounds and covariance",6,native-dynamics-and-reachability.md,63,"1. Foundations and standing results / 1.2 Finite stages, restrictions and cost"
+Volume III,D.32,1.4,Lemma,Positive support calculus,6,native-dynamics-and-reachability.md,67,"1. Foundations and standing results / 1.2 Finite stages, restrictions and cost"
+Volume III,D.33,1.5,Lemma,Three-state logarithmic pairing,6,native-dynamics-and-reachability.md,69,"1. Foundations and standing results / 1.2 Finite stages, restrictions and cost"
+Volume III,D.3,1.6,Proposition,Cost differential and Hessian,6,native-dynamics-and-reachability.md,78,"1. Foundations and standing results / 1.2 Finite stages, restrictions and cost"
+Volume III,D.8,1.7,Proposition,Distinguishability bounds cost change,7,native-dynamics-and-reachability.md,92,"1. Foundations and standing results / 1.2 Finite stages, restrictions and cost"
+Volume III,D.34,1.8,Lemma,Trace discrimination and entropy bound,7,native-dynamics-and-reachability.md,98,"1. Foundations and standing results / 1.2 Finite stages, restrictions and cost"
+Volume III,D.5,1.9,Definition,Rooms and retention,7,native-dynamics-and-reachability.md,104,1. Foundations and standing results / 1.3 Which trace does an interface use?
+Volume III,D.6,1.10,Theorem,Lift and interface decomposition,7,native-dynamics-and-reachability.md,110,1. Foundations and standing results / 1.3 Which trace does an interface use?
+Volume III,D.7,1.11,Theorem,Nested balance and room criteria,7,native-dynamics-and-reachability.md,117,1. Foundations and standing results / 1.3 Which trace does an interface use?
+Volume III,C.2,1.12,Proposition,One trace along a tower,8,native-dynamics-and-reachability.md,124,1. Foundations and standing results / 1.3 Which trace does an interface use?
+Volume III,D.9,1.13,Definition,Density boundary,8,native-dynamics-and-reachability.md,137,1. Foundations and standing results / 1.4 Registration and supported comparison
+Volume III,D.10,1.14,Proposition,Registration and self-invariance,8,native-dynamics-and-reachability.md,145,1. Foundations and standing results / 1.4 Registration and supported comparison
+Volume III,D.11,1.15,Definition,Slices and attention,8,native-dynamics-and-reachability.md,147,1. Foundations and standing results / 1.4 Registration and supported comparison
+Volume III,D.12,1.16,Theorem,Attention and retained correlation,8,native-dynamics-and-reachability.md,154,1. Foundations and standing results / 1.4 Registration and supported comparison
+Volume III,D.41,1.17,Theorem,Least mutually sufficient interfaces,9,native-dynamics-and-reachability.md,160,1. Foundations and standing results / 1.4 Registration and supported comparison
+Volume III,D.13,1.18,Definition,Supported comparison,9,native-dynamics-and-reachability.md,167,1. Foundations and standing results / 1.4 Registration and supported comparison
+Volume III,D.14,1.19,Theorem,Comparison maps and their round trip,9,native-dynamics-and-reachability.md,175,1. Foundations and standing results / 1.4 Registration and supported comparison
+Volume III,D.15,1.20,Theorem,Correlation order and pulled reference,10,native-dynamics-and-reachability.md,198,1. Foundations and standing results / 1.4 Registration and supported comparison
+Volume III,N.4,1.21,Theorem,General commuting-family account,10,native-dynamics-and-reachability.md,206,1. Foundations and standing results / 1.5 Correlation on a specified cut
+Volume III,D.16,1.22,Definition,Tensor cut,10,native-dynamics-and-reachability.md,212,1. Foundations and standing results / 1.5 Correlation on a specified cut
+Volume III,D.17,1.23,Theorem,Universal preservation on a cut,10,native-dynamics-and-reachability.md,214,1. Foundations and standing results / 1.5 Correlation on a specified cut
+Volume III,D.19,1.24,Definition,Native action and exchange rate,10,native-dynamics-and-reachability.md,222,1. Foundations and standing results / 1.6 One specified act
+Volume III,D.40,1.25,Proposition,Differential and single-family flow,11,native-dynamics-and-reachability.md,229,1. Foundations and standing results / 1.6 One specified act
+Volume III,D.35,1.26,Lemma,Binary action,11,native-dynamics-and-reachability.md,236,1. Foundations and standing results / 1.6 One specified act
+Volume III,D.20,1.27,Theorem,Activity and recurrence,11,native-dynamics-and-reachability.md,249,1. Foundations and standing results / 1.6 One specified act
+Volume III,D.21,1.28,Theorem,Generator characterisation,11,native-dynamics-and-reachability.md,251,1. Foundations and standing results / 1.6 One specified act
+Volume III,S.22,1.29,Proposition,Scale and conjugation,11,native-dynamics-and-reachability.md,253,1. Foundations and standing results / 1.6 One specified act
+Volume III,D.23,2.1,Theorem,Cost exchange and the local equation,12,native-dynamics-and-reachability.md,261,2. From one act to a global flow / 2.1 When each act changes the others
+Volume III,D.42,2.2,Theorem,Global continuation through changes of marginal rank,13,native-dynamics-and-reachability.md,281,2. From one act to a global flow / 2.2 Continuation through changes of rank
+Volume III,N.10,2.2a,Example,A participating family gains an occupied level,15,native-dynamics-and-reachability.md,336,2. From one act to a global flow / 2.2 Continuation through changes of rank
+Volume III,O.66,2.3,Proposition,Stability without a common support,15,native-dynamics-and-reachability.md,358,2. From one act to a global flow / 2.3 Stability without a spectral lower bound
+Volume III,M.12,2.4,Proposition,Native spectral comb,17,native-dynamics-and-reachability.md,395,2. From one act to a global flow / 2.4 Which readings can move?
+Volume III,S.23,2.5,Remark,Finite invariant subalgebras,17,native-dynamics-and-reachability.md,410,2. From one act to a global flow / 2.4 Which readings can move?
+Volume III,D.4,3.1,Theorem,Least-cost completion and Legendre potential,18,native-dynamics-and-reachability.md,418,3. What a cost can tell us about motion / 3.1 Completing a set of expectations
+Volume III,S.3,3.2,Proposition,Covariance of the cost slope,19,native-dynamics-and-reachability.md,468,3. What a cost can tell us about motion / 3.1 Completing a set of expectations
+Volume III,N.2,3.3,Proposition,Conditioning on one fibre,19,native-dynamics-and-reachability.md,481,3. What a cost can tell us about motion / 3.2 Conditioning at the boundary
+Volume III,N.3,3.4,Proposition,Conditioning on all fibres,20,native-dynamics-and-reachability.md,487,3. What a cost can tell us about motion / 3.2 Conditioning at the boundary
+Volume III,D.22,3.5,Theorem,Work and displacement,20,native-dynamics-and-reachability.md,495,"3. What a cost can tell us about motion / 3.3 Cost change, rotation and stationarity"
+Volume III,D.24,3.6,Proposition,Density balance and cost-null motion,20,native-dynamics-and-reachability.md,507,"3. What a cost can tell us about motion / 3.3 Cost change, rotation and stationarity"
+Volume III,S.2,3.7,Proposition,A scalar budget does not determine motion,21,native-dynamics-and-reachability.md,531,"3. What a cost can tell us about motion / 3.3 Cost change, rotation and stationarity"
+Volume III,O.20,3.8,Proposition,Correlation across resolutions,22,native-dynamics-and-reachability.md,545,3. What a cost can tell us about motion / 3.4 Changing the resolution of a cut
+Volume III,O.37,3.9,Proposition,Complete correlation budget,22,native-dynamics-and-reachability.md,565,3. What a cost can tell us about motion / 3.4 Changing the resolution of a cut
+Volume III,D.18,3.10,Proposition,Padding and boundary ledgers,22,native-dynamics-and-reachability.md,578,3. What a cost can tell us about motion / 3.4 Changing the resolution of a cut
+Volume III,D.25,3.11,Theorem,Overlapping correlation account,23,native-dynamics-and-reachability.md,594,3. What a cost can tell us about motion / 3.5 Overlapping groups
+Volume III,S.20,4.1,Theorem,Covariant generators from the state alone,24,native-dynamics-and-reachability.md,612,4. Identifying an interaction / 4.1 Can the state supply a cut?
+Volume III,S.30,4.2,Corollary,Spectrally weighted Haar means,24,native-dynamics-and-reachability.md,614,4. Identifying an interaction / 4.1 Can the state supply a cut?
+Volume III,S.21,4.3,Theorem,No fully covariant tensor cut,24,native-dynamics-and-reachability.md,616,4. Identifying an interaction / 4.1 Can the state supply a cut?
+Volume III,R.25,4.4,Theorem,Relational selection criterion,24,native-dynamics-and-reachability.md,626,4. Identifying an interaction / 4.2 What relational data can select
+Volume III,R.26,4.5,Theorem,The algebra retained by a conditional history,25,native-dynamics-and-reachability.md,642,4. Identifying an interaction / 4.2 What relational data can select
+Volume III,R.27,4.6,Proposition,A boundary selected by discrimination,26,native-dynamics-and-reachability.md,671,4. Identifying an interaction / 4.2 What relational data can select
+Volume III,R.28,4.7,Theorem,Finest primitive-compatible cut,27,native-dynamics-and-reachability.md,686,4. Identifying an interaction / 4.3 A tensor cut reconstructed from primitive tests
+Volume III,D.26,4.8,Definition,Normalised exchange,28,native-dynamics-and-reachability.md,713,4. Identifying an interaction / 4.4 A matched pair
+Volume III,D.31,4.9,Proposition,Partial-swap account,29,native-dynamics-and-reachability.md,729,4. Identifying an interaction / 4.5 Exchange of two states
+Volume III,D.43,4.10,Theorem,Identification of pair exchange on a specified cut,29,native-dynamics-and-reachability.md,752,4. Identifying an interaction / 4.6 What would identify an exchange law?
+Volume III,N.5,4.11,Proposition,Finite test with unknown matching,31,native-dynamics-and-reachability.md,786,4. Identifying an interaction / 4.6 What would identify an exchange law?
+Volume III,D.44,4.12,Proposition,A finite-extent test of pair orientation,33,native-dynamics-and-reachability.md,850,4. Identifying an interaction / 4.7 A persistent pair and a changing response
+Volume III,N.11,4.12a,Proposition,Independent blank extensions,34,native-dynamics-and-reachability.md,876,4. Identifying an interaction / 4.8 What persists when the description changes?
+Volume III,N.12,4.12b,Construction,A correlated extension with a persistent leading pair,35,native-dynamics-and-reachability.md,888,4. Identifying an interaction / 4.8 What persists when the description changes?
+Volume III,N.13,4.12c,Proposition,Change of the dominant pair,36,native-dynamics-and-reachability.md,911,4. Identifying an interaction / 4.8 What persists when the description changes?
+Volume III,N.14,4.12d,Proposition,Isolation of product instants,36,native-dynamics-and-reachability.md,929,4. Identifying an interaction / 4.8 What persists when the description changes?
+Volume III,R.49,4.13,Theorem,Reciprocal native encounters with equal scalar accounts,37,native-dynamics-and-reachability.md,939,4. Identifying an interaction / 4.9 Equal costs and different readings
+Volume III,N.15,4.14,Example,Equal cost histories at the same extent,39,native-dynamics-and-reachability.md,988,4. Identifying an interaction / 4.9 Equal costs and different readings
+Volume III,R.29,5.1,Theorem,Native midpoint interpolation,40,native-dynamics-and-reachability.md,1012,5. Reachability and sharp extent / 5.1 A single act between two rays
+Volume III,R.36,5.2,Theorem,Full native-orbit reachability,41,native-dynamics-and-reachability.md,1049,5. Reachability and sharp extent / 5.2 Reaching the entire unitary orbit
+Volume III,R.37,5.3,Theorem,Complete invariants and fixed readings,43,native-dynamics-and-reachability.md,1105,5. Reachability and sharp extent / 5.3 Invariants and reading ranges
+Volume III,R.38,5.4,Theorem,Sharp native reading range,43,native-dynamics-and-reachability.md,1119,5. Reachability and sharp extent / 5.3 Invariants and reading ranges
+Volume III,R.43,5.5,Lemma,Flat-tail maximal-abelian realisation,45,native-dynamics-and-reachability.md,1157,5. Reachability and sharp extent / 5.4 One distinguished weight in an abelian family
+Volume III,R.39,5.6,Theorem,Maximum native activity and its complete directions,46,native-dynamics-and-reachability.md,1199,5. Reachability and sharp extent / 5.5 Maximum native speed and its directions
+Volume III,R.40,5.7,Theorem,Native extent infimum and finite-word nonattainment,49,native-dynamics-and-reachability.md,1307,5. Reachability and sharp extent / 5.6 Why no finite word minimises extent
+Volume III,R.47,5.8,Theorem,Complete fixed-cost one-act range on a two-level stage,51,native-dynamics-and-reachability.md,1392,5. Reachability and sharp extent / 5.7 Reading ranges at fixed cost and extent
+Volume III,R.41,6.1,Theorem,Non-entailment of a designated next reading,55,native-dynamics-and-reachability.md,1519,6. What the available actions determine / 6.1 Available acts and the next reading
+Volume III,R.50,6.2,Theorem,Binary activation and its exceptional case,59,native-dynamics-and-reachability.md,1616,6. What the available actions determine / 6.2 Accessible binary activation
+Volume III,R.51,6.3,Theorem,Constructive activation and paired successors,60,native-dynamics-and-reachability.md,1645,6. What the available actions determine / 6.2 Accessible binary activation
+Volume III,R.52,6.4,Theorem,Departure from an occupied ready subspace,61,native-dynamics-and-reachability.md,1682,6. What the available actions determine / 6.3 Readiness and the recording contract
+Volume III,R.53,6.5,Proposition,Correct labels and input overlap,61,native-dynamics-and-reachability.md,1695,6. What the available actions determine / 6.3 Readiness and the recording contract
+Volume III,R.54,6.6,Proposition,State-and-cut selection obstruction,62,native-dynamics-and-reachability.md,1718,6. What the available actions determine / 6.4 Covariance and an independently ready apparatus
+Volume III,R.42,6.7,Theorem,Confluence of commuting or nested native families,63,native-dynamics-and-reachability.md,1747,6. What the available actions determine / 6.5 When the order of acts is immaterial
+Volume III,R.55,6.8,Proposition,Exact simultaneous local solution,66,native-dynamics-and-reachability.md,1845,6. What the available actions determine / 6.6 Simultaneous local native directions
+Volume III,R.56,6.9,Construction,Equal scalar accounts and different joint laws,66,native-dynamics-and-reachability.md,1856,6. What the available actions determine / 6.6 Simultaneous local native directions
+Volume III,R.57,6.10,Theorem,Maximal common Heisenberg algebra,68,native-dynamics-and-reachability.md,1916,6. What the available actions determine / 6.7 Common operator laws and fixed-input readings
+Volume III,R.24,6.11,Proposition,Dependency and normalisation,71,native-dynamics-and-reachability.md,2027,6. What the available actions determine / 6.8 What a construction determines

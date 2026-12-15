@@ -1,0 +1,36 @@
+% Schematic cone and output latitude; the last panel looks along the z-axis.
+\node[lead] at (26,63) {Axes at fixed cost};
+\node[lead] at (80,63) {Possible outputs};
+\node[lead] at (134,63) {Reader projection};
+\draw[gridline] (52,4)--(52,64) (107,4)--(107,64);
+\foreach \x in {25,79}{
+ \draw[gridline] (\x,34) circle (19mm);
+ \draw[gridline,densely dashed] (\x,34) ellipse (19mm and 4mm);
+ \draw[wire,->] (\x,12)--(\x,57) node[right] {$z$};
+}
+\fill[light,opacity=.85] (25,34)--(9.8,45.4) arc[start angle=180,end angle=360,x radius=15.2mm,y radius=3.3mm]--cycle;
+\draw[wire,accent] (9.8,45.4)--(25,34)--(40.2,45.4);
+\draw[curve] (25,45.4) ellipse (15.2mm and 3.3mm);
+\draw[wire,accent,->,line width=1pt] (25,34)--(34.7,42.9);
+\node[anchor=west,text=accent] at (35,40) {$G_\phi$};
+\draw[wire,->,blueink,line width=.8pt] (25,34)--(25,53);
+\node[blueink,left] at (24,55.5) {$r\hat z$};
+\node[note] at (25,6) {$n_z=m$};
+\fill[blueink] (79,53) circle (1mm);
+\node[blueink,left] at (78,55.5) {$r\hat z$};
+\draw[curve] (79,41.6) ellipse (17.41mm and 3.8mm);
+\draw[wire,->] (79,41.6)--(96.41,41.6) node[midway,fill=white,inner sep=.5mm] {$R$};
+\draw[gridline,dashed] (96.41,41.6)--(99.8,41.6) (98,34)--(99.8,34);
+\draw[wire,brick,<->] (99.8,34)--(99.8,41.6) node[midway,right,inner sep=.6mm,text=brick] {$r\zeta$};
+\node[note] at (79,6) {$R=r\sqrt{1-\zeta^2}$};
+\draw[curve] (134,39) circle (15mm);
+\draw[wire,->] (114,39)--(155,39);
+\node at (135,43) {$b_\perp$};
+\foreach \x in {119,149}{
+ \draw[gridline,dashed] (\x,39)--(\x,16);
+ \fill[accent] (\x,39) circle (.8mm);
+ \fill[brick] (\x,16) circle (1mm);
+}
+\draw[curve,brick] (119,16)--(149,16);
+\draw[wire] (134,14)--(134,18);
+\node[note] at (134,6) {Width $2|b_\perp|R$};

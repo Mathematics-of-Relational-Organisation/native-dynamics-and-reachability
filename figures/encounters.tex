@@ -1,0 +1,35 @@
+% Orthographic projection of r_A, gamma=kt. Matrix paths cA+i s B_j.
+\node[lead] at (37,63) {First marginal};
+\node[lead] at (118,63) {Probability of equal labels};
+\draw[gridline] (73,4) -- (73,64);
+\begin{scope}[shift={(36,30)},x=38mm,y=38mm]
+\draw[gridline,densely dashed] (0,0) circle[radius=22.8mm];
+\draw[wire,->] (-.79,0)--(.8,0) node[right] {$x$};
+\draw[wire,->] (0,-.5)--(0,.76) node[right] {\small $(y+z)/\sqrt2$};
+\draw[curve,domain=0:90,samples=80,variable=\a]
+ plot ({2*sqrt(10)*sin(\a)^2/11},{(.6*cos(\a)^2+sin(2*\a)/sqrt(11))/sqrt(2)});
+\draw[curve,brick,domain=0:90,samples=80,variable=\a]
+ plot ({-6*sin(\a)^2/11},{(.6*cos(\a)^2+2*sin(\a)^2/11-2*sin(2*\a)/sqrt(110))/sqrt(2)});
+\fill[ink] (0,.42426) circle[radius=1mm] node[above left=1mm] {$A$};
+\fill[accent] (.57496,0) circle[radius=1mm] node[below=1mm,text=accent] {$B_1$};
+\fill[brick] (-.54545,.12856) circle[radius=1mm] node[above left,text=brick] {$B_2$};
+\end{scope}
+\begin{scope}[shift={(86,12)},x=58mm,y=42mm]
+\foreach \y/\t in {0/0,0.5/{1/2},1/1}{
+ \draw[gridline] (0,\y) node[left] {\small $\t$} -- (1,\y);
+}
+\draw[wire] (0,1.08)--(0,0)--(1,0);
+\draw[gridline,dashed] (1,0)--(1,1);
+\foreach \x/\t in {0/0,.5/{\pi/4},1/{\pi/2}}{
+ \draw[wire] (\x,0)--(\x,-.035) node[below] {\small $\t$};
+}
+\draw[curve,domain=0:1,samples=80] plot (\x,{1-10*sin(90*\x)^2/11});
+\draw[curve,brick,domain=0:1,samples=80] plot (\x,{1-2*sin(90*\x)^2/11});
+\fill[ink] (0,1) circle[radius=.85mm];
+\fill[accent] (1,{1/11}) circle[radius=1mm] node[right=1mm,text=accent] {$1/11$};
+\fill[brick] (1,{9/11}) circle[radius=1mm] node[right=1mm,text=brick] {$9/11$};
+\node[below left,text=accent] at (.46,.5) {$B_1$};
+\node[above,text=brick] at (.67,.87) {$B_2$};
+\end{scope}
+\node[note] at (36,4) {Initial Bloch radius $3/5$};
+\node at (155,9) {$kt$};

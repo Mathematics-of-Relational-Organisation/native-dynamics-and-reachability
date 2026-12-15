@@ -1,0 +1,38 @@
+{
+  "series": "The Mathematics of Relational Organisation",
+  "volume": "Volume III",
+  "title": "Native Dynamics and Reachability",
+  "subtitle": "From a specified act to the limits of selection",
+  "author": "Serdar Yaman",
+  "date": "December 2026",
+  "edition": "Review edition",
+  "slug": "native-dynamics-and-reachability",
+  "requires": [
+    "what-present-relations-determine",
+    "distinctions-in-relation"
+  ],
+  "orcid": "0009-0005-8060-5126",
+  "version": "1.0.0",
+  "release_date": "2026-12-15",
+  "publication_doi": "10.5281/zenodo.25219003",
+  "software_doi": "10.5281/zenodo.25219010",
+  "summary": "A family of tests acts through the logarithm of its own density. For a finite list of families with fixed real weights we prove that the joint flow exists uniquely for all extents, even when a marginal changes rank. We give conditions under which local response rates identify pair exchange. When every family on a full matrix stage is available, finite sequences of acts reach the whole unitary orbit. On that same stage, the infimum of the accumulated absolute extent between two pure rays is their projective angle divided by the maximum native projective speed. No finite sequence attains this infimum for distinct rays. Finally, we determine which readings agree across alternative continuations.",
+  "publication_type": "working-paper",
+  "focus": 3,
+  "prerequisites": [
+    "what-present-relations-determine",
+    "distinctions-in-relation"
+  ],
+  "leanRoots": [
+    ".",
+    "relay"
+  ],
+  "software_summary": "The companion gives selected Lean proofs for native acts, joint stability, support changes and reachability. Reproducible calculations cover exchange, equal-cost comparisons, the extent infimum, qubit reading ranges and simultaneous local actions.",
+  "keywords": [
+    "native dynamics",
+    "unitary orbits",
+    "information cost",
+    "finite control"
+  ],
+  "availability": "The companion includes the Lean sources, theorem types and replay record. Run `make examples` to reproduce the checks in `examples/checks.py` for the rank change, stability example, partial swap, rate inversion, three-pair bounds, both equal-cost comparisons, maximum variance and excess extent, the qubit reading interval, trace and cut conventions, apparatus symmetry and equal-speed local solutions. These calculations use explicit finite inputs and require no external dataset. No new experimental data are reported."
+}

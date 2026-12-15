@@ -1,0 +1,56 @@
+name = "mroVolumeIII"
+defaultTargets = ["MroVolumeIII", "MroVolumeIIIRelay"]
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false }
+
+[[lean_lib]]
+name = "MroVolumeIII"
+roots = [
+  "DistinctionsDynamics.AutonomousProgram",
+  "DistinctionsDynamics.ClockRecovery",
+  "DistinctionsDynamics.FiniteReport",
+  "DistinctionsDynamics.FoundationCost",
+  "DistinctionsDynamics.FoundationFlow",
+  "DistinctionsDynamics.FoundationGradient",
+  "DistinctionsDynamics.FoundationState",
+  "DistinctionsDynamics.GeneratorBinaryRegularity",
+  "DistinctionsDynamics.Identification",
+  "DistinctionsDynamics.JointStability",
+  "DistinctionsDynamics.LinearClosure",
+  "DistinctionsDynamics.NativeActivation",
+  "DistinctionsDynamics.NativeConfluence",
+  "DistinctionsDynamics.NativeRecordTransfer",
+  "DistinctionsDynamics.NativeResponse",
+  "DistinctionsDynamics.PairRecovery",
+  "DistinctionsDynamics.Part1.Foundations",
+  "DistinctionsDynamics.Part2.Observer",
+  "DistinctionsDynamics.Part3.RenderedStructure",
+  "DistinctionsDynamics.Part4.MechanicsAndMatter",
+  "DistinctionsDynamics.Part5.Cosmology",
+  "DistinctionsDynamics.Part6.StructuralBoundary",
+  "DistinctionsDynamics.PersistentWeb",
+  "DistinctionsDynamics.Preservation",
+  "DistinctionsDynamics.ProcessSelection",
+  "DistinctionsDynamics.ReciprocalClosure",
+  "DistinctionsDynamics.ReciprocalRegistration",
+  "DistinctionsDynamics.RelationalClosure",
+  "DistinctionsDynamics.Resolution",
+  "DistinctionsDynamics.ResponseClasses",
+  "DistinctionsDynamics.RootLift",
+  "DistinctionsDynamics.RootSelection",
+  "DistinctionsDynamics.Separation"
+]
+
+[[lean_lib]]
+name = "MroVolumeIIIRelay"
+srcDir = "relay"
+roots = [
+  "Plane"
+]
+
+[[require]]
+name = "presentRelations"
+path = "../../what-present-relations-determine/lean"
+
+[[require]]
+name = "distinctionsInRelation"
+path = "../../distinctions-in-relation/lean"

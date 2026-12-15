@@ -1,0 +1,21 @@
+% The two lifts share one rectangular estimate.
+\node[lead,anchor=west] at (1,62) {One estimate, two evolutions};
+\node[anchor=east,note] at (159,62) {$F(B)=i\sum_j a_j K_{S_j}(BB^*)B$};
+\draw[gridline] (2,57) -- (158,57);
+\node[platecap] at (27,51) {VARIABLE};
+\node[platecap] at (82,51) {EVOLUTION};
+\node[platecap] at (136,51) {DISTANCE FACTOR};
+\fill[light,rounded corners=1.2mm] (2,29) rectangle (158,46);
+\node[note] at (27,41) {Hermitian root};
+\node at (27,34) {$R=\sqrt{\rho}$};
+\node at (82,38) {$\dot R=F(R)+F(R)^*$};
+\node at (136,38) {$e^{2A|t|}$};
+\node[note] at (27,20) {Amplitude};
+\node at (27,13) {$BB^*=\rho$};
+\node at (82,17) {$\dot B=F(B)$};
+\node at (136,17) {$e^{A|t|}$};
+\foreach \y in {38,17} {
+ \draw[wire,->] (48,\y) -- (56,\y);
+ \draw[wire,->] (107,\y) -- (115,\y);
+}
+\draw[gridline] (2,6) -- (158,6);

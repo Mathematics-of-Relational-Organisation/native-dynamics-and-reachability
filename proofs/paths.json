@@ -1,0 +1,22 @@
+[
+  [
+    "CfD.Existence.factor",
+    "CfD.Profiles.factor_iff"
+  ],
+  [
+    "CfD.Profiles.common_decoder",
+    "CfD.Profiles.factor_iff"
+  ],
+  [
+    "CfD.Profiles.route_iff",
+    "CfD.Profiles.two_tests"
+  ],
+  [
+    "CfD.Profiles.minimal",
+    "CfD.Profiles.reader_predicts"
+  ],
+  [
+    "DistinctionsDynamics.Resolution.observableClosure_minimal",
+    "DistinctionsDynamics.LinearClosure.minimal"
+  ]
+]
